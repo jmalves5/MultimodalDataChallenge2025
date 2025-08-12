@@ -1,0 +1,11 @@
+{
+  "dinov2_variant": "dinov2_vitb14",
+  "freeze_backbone": true,
+  "num_classes": 183,
+  "lr_head": 0.001,
+  "lr_backbone": 5e-06,
+  "use_focal_loss": true,
+  "focal_gamma": 2.0,
+  "use_class_balancing": true,
+  "alpha_scalar": null
+}
